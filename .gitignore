@@ -5,3 +5,6 @@ node_modules/
 # Ignore self-skill which is a build artifact
 .claude/skills/playwright-cli/
 /tmp/
+.npmrc
+# Playwright CLI output (may contain credentials)
+.playwright-cli/

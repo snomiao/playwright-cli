@@ -8,7 +8,7 @@
   },
   "homepage": "https://playwright.dev",
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "author": {
     "name": "Microsoft Corporation"
@@ -18,12 +18,11 @@
     "test": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "1.59.0-alpha-1773608981000",
+    "@playwright/test": "1.67.0-alpha-2026-12-28",
     "@types/node": "^25.2.1"
   },
   "dependencies": {
-    "minimist": "^1.2.5",
-    "playwright": "1.59.0-alpha-1773608981000",
+    "playwright": "1.67.0-alpha-2026-12-28",
     "playwright-core": "file:../playwright/packages/playwright-core"
   },
   "bin": {
